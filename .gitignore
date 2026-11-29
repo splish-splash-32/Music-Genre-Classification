@@ -1,0 +1,7 @@
+# python bytecode/cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# virtual environment
+.venv/
