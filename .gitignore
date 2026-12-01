@@ -5,3 +5,7 @@ __pycache__/
 
 # virtual environment
 .venv/
+
+# GTZAN wav and mel files
+GTZAN_wavs_*
+GTZAN_Mel_*
