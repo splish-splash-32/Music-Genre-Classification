@@ -9,3 +9,7 @@ __pycache__/
 # GTZAN wav and mel files
 GTZAN_wavs_*
 GTZAN_Mel_*
+
+# ignore generated confusion matrices and markdown tables
+confusion_matrices/
+experiment_*.md
